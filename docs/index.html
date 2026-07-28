@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Truck Race Prototype</title>
+  <link rel="stylesheet" href="./src/style.css" />
+</head>
+<body>
+  <header class="header" role="banner">
+    <h1 id="title">Truck Race Prototype</h1>
+
+    <div class="controls" role="region" aria-label="Game controls">
+      <label for="players" class="label">Pilotos</label>
+      <select id="players" aria-label="Number of players">
+        <option value="4">4</option>
+        <option value="8" selected>8</option>
+        <option value="16">16</option>
+        <option value="24">24</option>
+        <option value="32">32</option>
+      </select>
+
+      <label for="player-select" class="label">Your truck</label>
+      <select id="player-select" aria-label="Select your truck">
+        <!-- options populated by script -->
+      </select>
+
+      <button id="start-btn">Start Race</button>
+      <button id="reset-btn">Reset</button>
+    </div>
+  </header>
+
+  <main class="main" role="main">
+    <section class="game" aria-label="Race track">
+      <canvas id="race-canvas" width="1280" height="720" role="img" aria-label="Race track canvas"></canvas>
+
+      <aside class="sidebar" aria-live="polite">
+        <div class="stat">
+          <strong>Time</strong>
+          <span id="race-time">0.00s</span>
+        </div>
+        <div class="stat">
+          <strong>Leader</strong>
+          <span id="leader">—</span>
+        </div>
+        <div class="instructions">
+          <p>Keyboard: <kbd>Space</kbd> to boost your truck (short burst).</p>
+          <p>Click a lane to spectate that truck.</p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <small>Prototype · uses an atlas named <code>trucks_atlas.png</code> and <code>trucks_atlas.json</code></small>
+  </footer>
+
+  <script src="./src/script.js" defer></script>
+</body>
+</html>
