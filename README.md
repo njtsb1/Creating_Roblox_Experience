@@ -2,7 +2,7 @@
 
 ## Truck Racing Game
 
-Project developed during the "Game Developer Training: Roblox & Metaverse" bootcamp, under the guidance of expert Leonardo Vasques.
+Project developed during the "Game Developer Training: Roblox & Metaverse" bootcamp, under the guidance of expert [Leonardo Vasques](https://www.linkedin.com/in/leonardovasques/ "Leonardo Vasques").
 The project uses a **texture atlas** containing 32 trucks (`trucks_atlas.png`) and metadata (`trucks_atlas.json`, `manifest.json`). It includes a **Node packer script** (`pack_atlas.js`) to automatically generate 1× and @2x atlases.
 
 ## Technologies Used
