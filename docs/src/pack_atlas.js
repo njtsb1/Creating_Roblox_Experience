@@ -121,4 +121,3 @@ buildAtlas().catch(err => {
   console.error('Error building atlas:', err);
   process.exit(1);
 });
-//Fix: adjust assets path in .gitignore and clear cache
